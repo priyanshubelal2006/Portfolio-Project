@@ -574,3 +574,155 @@ body {
         width: 0;
     }
 }
+
+.tech-section {
+  --cream: #f5f0e7;
+  --card: #fffcf6;
+  --ink: #171412;
+  --muted: #77716a;
+  --border: #ded6c9;
+  --crimson: #ff1e56;
+
+  padding: 110px 6%;
+  background-color: var(--cream);
+  background-image: repeating-linear-gradient(
+    135deg,
+    transparent,
+    transparent 5px,
+    rgba(23, 20, 18, 0.025) 5px,
+    rgba(23, 20, 18, 0.025) 6px
+  );
+}
+
+.tech-heading {
+  max-width: 700px;
+  margin-bottom: 55px;
+}
+
+.tech-heading > span,
+.tech-label {
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.tech-heading h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(42px, 6vw, 76px);
+  font-weight: 400;
+  color: var(--ink);
+  margin: 20px 0;
+  letter-spacing: -2px;
+}
+
+.tech-heading h2 em {
+  color: var(--crimson);
+}
+
+.tech-heading p,
+.tech-card > p {
+  color: var(--muted);
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.tech-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 32px;
+  padding: clamp(25px, 4vw, 48px);
+  transition: border-color 0.3s ease,
+              transform 0.3s ease;
+}
+
+.tech-card:hover {
+  border-color: var(--crimson);
+  transform: translateY(-5px);
+}
+
+.tech-card h3 {
+  font-family: Georgia, serif;
+  color: var(--ink);
+  font-size: clamp(28px, 3vw, 42px);
+  font-weight: 400;
+  letter-spacing: -1px;
+  margin: 28px 0 20px;
+}
+
+.tech-card > p {
+  margin-bottom: 32px;
+}
+
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 35px;
+}
+
+.skill-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 12px 23px;
+  border: 1px solid var(--border);
+  border-radius: 100px;
+  color: var(--ink);
+  font-size: 15px;
+  transition: all 0.25s ease;
+}
+
+.skill-pill.featured {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--card);
+}
+
+.skill-pill:hover {
+  background: var(--crimson);
+  border-color: var(--crimson);
+  color: white;
+}
+
+.additional-card {
+  background: #f0e7da;
+}
+
+.additional-card .tech-label {
+  color: #b51e43;
+}
+
+@media (max-width: 768px) {
+  .tech-section {
+    padding: 75px 5%;
+  }
+
+  .tech-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .tech-card {
+    border-radius: 25px;
+    padding: 28px 24px;
+  }
+
+  .tech-card h3 {
+    font-size: 34px;
+  }
+
+  .skill-list {
+    gap: 9px;
+  }
+
+  .skill-pill {
+    padding: 10px 17px;
+    font-size: 14px;
+  }
+}
