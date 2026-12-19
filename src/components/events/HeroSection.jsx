@@ -5,6 +5,7 @@ import { AnimatedGradientText } from "../ui/animated-gradient-text";
 import { Link } from "react-router";
 import { ShimmerButton } from "../ui/shimmer-button";
 import { Pointer } from "../ui/pointer";
+import { TextAnimate } from "../ui/text-animate";
 
 export const HeroSection = ({
     avatarSrc = "/avatarImage.jpg",
@@ -26,17 +27,15 @@ export const HeroSection = ({
         const rotateX = ((y - centerY) / centerY) * -10;
         const rotateY = ((x - centerX) / centerX) * 10;
 
-        cardRef.current.style.transform = `perspective(1200px) rotateX(${rotateX}deg) rotateY(${
-            isFlipped ? rotateY + 180 : rotateY
-        }deg)`;
+        cardRef.current.style.transform = `perspective(1200px) rotateX(${rotateX}deg) rotateY(${isFlipped ? rotateY + 180 : rotateY
+            }deg)`;
     };
 
     const handleMouseLeave = () => {
         if (!cardRef.current) return;
 
-        cardRef.current.style.transform = `perspective(1200px) rotateX(0deg) rotateY(${
-            isFlipped ? 180 : 0
-        }deg)`;
+        cardRef.current.style.transform = `perspective(1200px) rotateX(0deg) rotateY(${isFlipped ? 180 : 0
+            }deg)`;
     };
 
     const toggleFlip = (e) => {
@@ -76,15 +75,9 @@ export const HeroSection = ({
                         <AuroraText>Belal</AuroraText>
                     </h1>
 
-                    <TypingAnimation
-                        className="max-w-xl mb-4 text-xl font-light leading-snug sm:text-2xl md:text-3xl text-neutral-300"
-                        showCursor={true}
-                        cursorStyle="underscore"
-                        typeSpeed="50"
-                        delay={1300}
-                    >
+                    <TextAnimate animation="slideLeft" by="character" delay={1.5} once={true}  className="text-2xl">
                         Full-stack developer. I make the internet look good and run fast.
-                    </TypingAnimation>
+                    </TextAnimate>
 
                     <p className="mb-10 text-xl font-black tracking-tight text-white sm:text-2xl">
                         You're

@@ -51,7 +51,10 @@ export default function PortfolioNavbar({
 
         {/* Desktop Navigation */}
         <nav className="hidden md:flex items-center gap-1 rounded-full px-4 py-1.5 bg-white/3 border border-white/10 text-sm text-neutral-300 backdrop-blur-md">
-          <Link to="/home" className="px-4 py-1.5 rounded-full hover:text-white hover:bg-white/5 transition">
+          <Link to="/" className="px-4 py-1.5 rounded-full hover:text-white hover:bg-white/5 transition">
+            Home
+          </Link>
+          <Link to="/about" className="px-4 py-1.5 rounded-full hover:text-white hover:bg-white/5 transition">
             About
           </Link>
 

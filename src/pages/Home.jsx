@@ -38,54 +38,53 @@ export default function Home() {
 
       <TechStack />
 
-    {/* Smaller Icon Cloud */}
-  
+      {/* Smaller Icon Cloud */}
 
-<section
-  className="relative py-12 overflow-hidden isolate md:py-16"
-  style={{
-    backgroundColor: "#F7F5EF",
-    backgroundImage: `
+
+      <section
+        className="relative py-12 overflow-hidden isolate md:py-16"
+        style={{
+          backgroundColor: "#F7F5EF",
+          backgroundImage: `
       radial-gradient(circle, rgba(23, 20, 28, 0.07) 1px, transparent 1.5px),
       linear-gradient(180deg, #F7F5EF 0%, #F1EDE4 100%)
     `,
-    backgroundSize: "9px 9px, 100% 100%",
-  }}
->
+          backgroundSize: "9px 9px, 100% 100%",
+        }}
+      >
 
-  <div className="relative z-10 px-6 mx-auto max-w-7xl">
+        <div className="relative z-10 px-6 mx-auto max-w-7xl">
 
-    {/* Heading */}
-    <div className="mb-6 text-center">
+          {/* Heading */}
+          <div className="mb-6 text-center">
 
-      <p className="text-[#FF1E56] text-xs md:text-sm tracking-[4px] font-semibold uppercase">
-        02 — My Ecosystem
-      </p>
+            <p className="text-[#FF1E56] text-xs md:text-sm tracking-[4px] font-semibold uppercase">
+              02 — My Ecosystem
+            </p>
 
-      <h2 className="mt-3 text-4xl md:text-5xl font-serif text-[#17141C]">
-        Tools I build <span className="text-[#FF1E56]">with.</span>
-      </h2>
+            <h2 className="mt-3 text-4xl md:text-5xl font-serif text-[#17141C]">
+              Tools I build <span className="text-[#FF1E56]">with.</span>
+            </h2>
 
-      <p className="mt-3 text-[#77716A] max-w-xl mx-auto text-sm md:text-base">
-        A collection of technologies, frameworks and tools
-        that power my digital creations.
-      </p>
+            <p className="mt-3 text-[#77716A] max-w-xl mx-auto text-sm md:text-base">
+              A collection of technologies, frameworks and tools
+              that power my digital creations.
+            </p>
 
-    </div>
+          </div>
 
-    {/* Icon Cloud */}
-    <div className="relative flex items-center justify-center w-full max-w-4xl mx-auto h-[480px]">
+          {/* Icon Cloud */}
+          <div className="relative flex items-center justify-center w-full max-w-4xl mx-auto h-120">
+            <IconCloud
+              images={techIcons}
+              showControl={false}
+            />
 
-      <IconCloud
-        images={techIcons}
-        showControl={false}
-      />
+          </div>
 
-    </div>
+        </div>
 
-  </div>
-
-</section>
+      </section>
 
 
     </div>

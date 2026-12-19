@@ -6,6 +6,7 @@ import NotFound from "./pages/NotFound"
 import Work from "./pages/Work"
 import Contact from "./pages/Contact"
 import PortfolioPrePreloader from "./pages/PortfolioPreloader"
+import AboutSection from "./pages/AboutSection"
 
 function App() {
   return (
@@ -15,6 +16,7 @@ function App() {
       <div className="flex-1">
         <Routes>
           <Route path="/" element={<Home />}></Route>
+          <Route path="/about" element={<AboutSection />}></Route>
           <Route path="/work" element={<Work />}></Route>
           <Route path="/contact" element={<Contact />}></Route>
           <Route path="*" element={<NotFound />}></Route>
