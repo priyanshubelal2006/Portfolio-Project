@@ -471,7 +471,7 @@ export default function AboutSection({
               {stack.map((tech) => (
                 <span
                   key={tech}
-                  className="about-stack-chip px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-xs font-mono text-neutral-200 hover:border-[#ff1e56] hover:bg-[#ff1e56]/15 hover:text-white transition-all cursor-default"
+                  className="about-stack-chip px-3.5 py-1.5 rounded-full bg-white/4 border border-white/10 text-xs font-mono text-neutral-200 hover:border-[#ff1e56] hover:bg-[#ff1e56]/15 hover:text-white transition-all cursor-default"
                 >
                   {tech}
                 </span>

@@ -94,7 +94,7 @@ export default function PortfolioNavbar({
           <nav className="flex flex-col gap-2 p-4">
 
             <Link
-              to="/home"
+              to="/about"
               onClick={closeMenu}
               className="px-4 py-3 text-sm transition rounded-xl text-neutral-300 hover:bg-white/5 hover:text-rose-400"
             >
